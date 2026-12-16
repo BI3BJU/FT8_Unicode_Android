@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Ожидание кадров FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Введите текст (UTF-8)</string>
+    <string name="ft8u_send">Передать</string>
+    <string name="ft8u_stop">Стоп</string>
+    <string name="ft8u_enter_text">Сначала введите текст</string>
+    <string name="ft8u_preparing">Подготовка к передаче…</string>
+    <string name="ft8u_bytes">Байты</string>
+    <string name="ft8u_frames">Кадры</string>
+    <string name="ft8u_time_s">Время</string>
+    <string name="ft8u_history_actions">Действия с историей</string>
+    <string name="ft8u_copy">Копировать</string>
+    <string name="ft8u_copy_all">Копировать всё</string>
+    <string name="ft8u_clear_history">Очистить историю</string>
+    <string name="ft8u_close">Закрыть</string>
+    <string name="ft8u_status_transmitting">Передача</string>
+    <string name="ft8u_status_transmit_complete">Передача завершена</string>
+    <string name="ft8u_status_transmit_abort">Передача прервана</string>
+    <string name="ft8u_status_receiving">Приём</string>
+    <string name="ft8u_status_received_complete">Приём завершён</string>
+    <string name="ft8u_status_received_error">Ошибка приёма</string>
+    <string name="ft8u_status_received_incomplete">Приём неполный</string>
+    <string name="ft8u_error_mode_unavailable">Доступно только в режиме FT8</string>
+    <string name="ft8u_error_text_range">Текст должен быть 1–143 байта UTF-8</string>
+    <string name="ft8u_waiting_slot">Ожидание слота %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Передача %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Настраиваемая</string>
+    <string name="customFreqMhzHint">Частота в МГц (напр. 14.090)</string>
+    <string name="customFreqInvalidMhz">Введите частоту в МГц с 3 знаками после запятой (напр. 14.090)</string>
+</resources>

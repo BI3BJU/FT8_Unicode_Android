@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">FT8 Unicode フレームを待機中…</string>
+    <string name="ft8u_input_hint">テキストを入力（UTF-8）</string>
+    <string name="ft8u_send">送信</string>
+    <string name="ft8u_stop">停止</string>
+    <string name="ft8u_enter_text">先にテキストを入力してください</string>
+    <string name="ft8u_preparing">送信準備中…</string>
+    <string name="ft8u_bytes">バイト</string>
+    <string name="ft8u_frames">フレーム</string>
+    <string name="ft8u_time_s">時間</string>
+    <string name="ft8u_history_actions">履歴操作</string>
+    <string name="ft8u_copy">コピー</string>
+    <string name="ft8u_copy_all">すべてコピー</string>
+    <string name="ft8u_clear_history">履歴を消去</string>
+    <string name="ft8u_close">閉じる</string>
+    <string name="ft8u_status_transmitting">送信中</string>
+    <string name="ft8u_status_transmit_complete">送信完了</string>
+    <string name="ft8u_status_transmit_abort">送信中止</string>
+    <string name="ft8u_status_receiving">受信中</string>
+    <string name="ft8u_status_received_complete">受信完了</string>
+    <string name="ft8u_status_received_error">受信エラー</string>
+    <string name="ft8u_status_received_incomplete">受信不完全</string>
+    <string name="ft8u_error_mode_unavailable">FT8 モードでのみ使用できます</string>
+    <string name="ft8u_error_text_range">テキストは 1〜143 バイトの UTF-8 である必要があります</string>
+    <string name="ft8u_waiting_slot">スロット %1$s を待機中 (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">送信中 %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">カスタム</string>
+    <string name="customFreqMhzHint">周波数（MHz、例: 14.090）</string>
+    <string name="customFreqInvalidMhz">MHz を小数 3 桁で入力してください（例: 14.090）</string>
+</resources>

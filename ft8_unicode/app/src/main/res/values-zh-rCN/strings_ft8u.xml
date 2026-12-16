@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">等待 FT8 Unicode 帧\u2026</string>
+    <string name="ft8u_input_hint">输入文本（UTF-8）</string>
+    <string name="ft8u_send">发射</string>
+    <string name="ft8u_stop">停止</string>
+    <string name="ft8u_enter_text">请输入文本</string>
+    <string name="ft8u_preparing">准备发射\u2026</string>
+    <string name="ft8u_bytes">字节</string>
+    <string name="ft8u_frames">帧</string>
+    <string name="ft8u_time_s">时间</string>
+    <string name="ft8u_history_actions">历史操作</string>
+    <string name="ft8u_copy">复制</string>
+    <string name="ft8u_copy_all">复制全部</string>
+    <string name="ft8u_clear_history">清除历史</string>
+    <string name="ft8u_close">关闭</string>
+    <string name="ft8u_status_transmitting">发射中</string>
+    <string name="ft8u_status_transmit_complete">发射完成</string>
+    <string name="ft8u_status_transmit_abort">发射中止</string>
+    <string name="ft8u_status_receiving">接收中</string>
+    <string name="ft8u_status_received_complete">接收完整</string>
+    <string name="ft8u_status_received_error">接收错误</string>
+    <string name="ft8u_status_received_incomplete">接收欠缺</string>
+    <string name="ft8u_error_mode_unavailable">仅 FT8 模式可用</string>
+    <string name="ft8u_error_text_range">文本需 1\u2013143 字节 UTF-8</string>
+    <string name="ft8u_waiting_slot">等待时隙 %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">发射中 %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">自定义</string>
+    <string name="customFreqMhzHint">频率（MHz，例如 14.090）</string>
+    <string name="customFreqInvalidMhz">请以 MHz 输入并保留 3 位小数（例如 14.090）</string>
+</resources>

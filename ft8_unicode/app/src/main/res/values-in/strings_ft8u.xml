@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Menunggu frame FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Masukkan teks (UTF-8)</string>
+    <string name="ft8u_send">Kirim</string>
+    <string name="ft8u_stop">Berhenti</string>
+    <string name="ft8u_enter_text">Masukkan teks terlebih dahulu</string>
+    <string name="ft8u_preparing">Menyiapkan pengiriman…</string>
+    <string name="ft8u_bytes">Byte</string>
+    <string name="ft8u_frames">Frame</string>
+    <string name="ft8u_time_s">Waktu</string>
+    <string name="ft8u_history_actions">Tindakan riwayat</string>
+    <string name="ft8u_copy">Salin</string>
+    <string name="ft8u_copy_all">Salin semua</string>
+    <string name="ft8u_clear_history">Hapus riwayat</string>
+    <string name="ft8u_close">Tutup</string>
+    <string name="ft8u_status_transmitting">Mengirim</string>
+    <string name="ft8u_status_transmit_complete">Pengiriman selesai</string>
+    <string name="ft8u_status_transmit_abort">Pengiriman dibatalkan</string>
+    <string name="ft8u_status_receiving">Menerima</string>
+    <string name="ft8u_status_received_complete">Penerimaan lengkap</string>
+    <string name="ft8u_status_received_error">Kesalahan penerimaan</string>
+    <string name="ft8u_status_received_incomplete">Penerimaan tidak lengkap</string>
+    <string name="ft8u_error_mode_unavailable">Hanya tersedia dalam mode FT8</string>
+    <string name="ft8u_error_text_range">Teks harus 1–143 byte UTF-8</string>
+    <string name="ft8u_waiting_slot">Menunggu slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Mengirim %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Kustom</string>
+    <string name="customFreqMhzHint">Frekuensi dalam MHz (mis. 14.090)</string>
+    <string name="customFreqInvalidMhz">Masukkan MHz dengan 3 desimal (mis. 14.090)</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Очікування кадрів FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Введіть текст (UTF-8)</string>
+    <string name="ft8u_send">Передати</string>
+    <string name="ft8u_stop">Стоп</string>
+    <string name="ft8u_enter_text">Спочатку введіть текст</string>
+    <string name="ft8u_preparing">Підготовка до передачі…</string>
+    <string name="ft8u_bytes">Байти</string>
+    <string name="ft8u_frames">Кадри</string>
+    <string name="ft8u_time_s">Час</string>
+    <string name="ft8u_history_actions">Дії з історією</string>
+    <string name="ft8u_copy">Копіювати</string>
+    <string name="ft8u_copy_all">Копіювати все</string>
+    <string name="ft8u_clear_history">Очистити історію</string>
+    <string name="ft8u_close">Закрити</string>
+    <string name="ft8u_status_transmitting">Передача</string>
+    <string name="ft8u_status_transmit_complete">Передачу завершено</string>
+    <string name="ft8u_status_transmit_abort">Передачу перервано</string>
+    <string name="ft8u_status_receiving">Приймання</string>
+    <string name="ft8u_status_received_complete">Приймання завершено</string>
+    <string name="ft8u_status_received_error">Помилка приймання</string>
+    <string name="ft8u_status_received_incomplete">Приймання неповне</string>
+    <string name="ft8u_error_mode_unavailable">Доступно лише в режимі FT8</string>
+    <string name="ft8u_error_text_range">Текст має бути 1–143 байти UTF-8</string>
+    <string name="ft8u_waiting_slot">Очікування слота %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Передача %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Користувацька</string>
+    <string name="customFreqMhzHint">Частота в МГц (напр. 14.090)</string>
+    <string name="customFreqInvalidMhz">Введіть частоту в МГц з 3 знаками після коми (напр. 14.090)</string>
+</resources>

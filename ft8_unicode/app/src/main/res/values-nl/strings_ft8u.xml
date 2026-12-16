@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Wachten op FT8 Unicode-frames…</string>
+    <string name="ft8u_input_hint">Tekst invoeren (UTF-8)</string>
+    <string name="ft8u_send">Zenden</string>
+    <string name="ft8u_stop">Stoppen</string>
+    <string name="ft8u_enter_text">Voer eerst tekst in</string>
+    <string name="ft8u_preparing">Voorbereiden op zenden…</string>
+    <string name="ft8u_bytes">Bytes</string>
+    <string name="ft8u_frames">Frames</string>
+    <string name="ft8u_time_s">Tijd</string>
+    <string name="ft8u_history_actions">Geschiedenisacties</string>
+    <string name="ft8u_copy">Kopiëren</string>
+    <string name="ft8u_copy_all">Alles kopiëren</string>
+    <string name="ft8u_clear_history">Geschiedenis wissen</string>
+    <string name="ft8u_close">Sluiten</string>
+    <string name="ft8u_status_transmitting">Bezig met zenden</string>
+    <string name="ft8u_status_transmit_complete">Zenden voltooid</string>
+    <string name="ft8u_status_transmit_abort">Zenden afgebroken</string>
+    <string name="ft8u_status_receiving">Bezig met ontvangen</string>
+    <string name="ft8u_status_received_complete">Ontvangst compleet</string>
+    <string name="ft8u_status_received_error">Ontvangstfout</string>
+    <string name="ft8u_status_received_incomplete">Ontvangst onvolledig</string>
+    <string name="ft8u_error_mode_unavailable">Alleen beschikbaar in FT8-modus</string>
+    <string name="ft8u_error_text_range">Tekst moet 1–143 UTF-8-bytes zijn</string>
+    <string name="ft8u_waiting_slot">Wachten op slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Zenden %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Aangepast</string>
+    <string name="customFreqMhzHint">Frequentie in MHz (bijv. 14.090)</string>
+    <string name="customFreqInvalidMhz">Voer MHz met 3 decimalen in (bijv. 14.090)</string>
+</resources>

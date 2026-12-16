@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">FT8 Unicode 프레임 대기 중…</string>
+    <string name="ft8u_input_hint">텍스트 입력(UTF-8)</string>
+    <string name="ft8u_send">송신</string>
+    <string name="ft8u_stop">중지</string>
+    <string name="ft8u_enter_text">먼저 텍스트를 입력하세요</string>
+    <string name="ft8u_preparing">송신 준비 중…</string>
+    <string name="ft8u_bytes">바이트</string>
+    <string name="ft8u_frames">프레임</string>
+    <string name="ft8u_time_s">시간</string>
+    <string name="ft8u_history_actions">기록 작업</string>
+    <string name="ft8u_copy">복사</string>
+    <string name="ft8u_copy_all">모두 복사</string>
+    <string name="ft8u_clear_history">기록 지우기</string>
+    <string name="ft8u_close">닫기</string>
+    <string name="ft8u_status_transmitting">송신 중</string>
+    <string name="ft8u_status_transmit_complete">송신 완료</string>
+    <string name="ft8u_status_transmit_abort">송신 중단</string>
+    <string name="ft8u_status_receiving">수신 중</string>
+    <string name="ft8u_status_received_complete">수신 완료</string>
+    <string name="ft8u_status_received_error">수신 오류</string>
+    <string name="ft8u_status_received_incomplete">수신 미완료</string>
+    <string name="ft8u_error_mode_unavailable">FT8 모드에서만 사용할 수 있습니다</string>
+    <string name="ft8u_error_text_range">텍스트는 1–143바이트 UTF-8이어야 합니다</string>
+    <string name="ft8u_waiting_slot">슬롯 %1$s 대기 중 (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">송신 중 %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">사용자 지정</string>
+    <string name="customFreqMhzHint">주파수(MHz, 예: 14.090)</string>
+    <string name="customFreqInvalidMhz">MHz를 소수 셋째 자리까지 입력하세요(예: 14.090)</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Aguardando quadros FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Insira texto (UTF-8)</string>
+    <string name="ft8u_send">Transmitir</string>
+    <string name="ft8u_stop">Parar</string>
+    <string name="ft8u_enter_text">Insira o texto primeiro</string>
+    <string name="ft8u_preparing">Preparando transmissão…</string>
+    <string name="ft8u_bytes">Bytes</string>
+    <string name="ft8u_frames">Quadros</string>
+    <string name="ft8u_time_s">Tempo</string>
+    <string name="ft8u_history_actions">Ações do histórico</string>
+    <string name="ft8u_copy">Copiar</string>
+    <string name="ft8u_copy_all">Copiar tudo</string>
+    <string name="ft8u_clear_history">Limpar histórico</string>
+    <string name="ft8u_close">Fechar</string>
+    <string name="ft8u_status_transmitting">Transmitindo</string>
+    <string name="ft8u_status_transmit_complete">Transmissão concluída</string>
+    <string name="ft8u_status_transmit_abort">Transmissão abortada</string>
+    <string name="ft8u_status_receiving">Recebendo</string>
+    <string name="ft8u_status_received_complete">Recepção completa</string>
+    <string name="ft8u_status_received_error">Erro de recepção</string>
+    <string name="ft8u_status_received_incomplete">Recepção incompleta</string>
+    <string name="ft8u_error_mode_unavailable">Disponível apenas no modo FT8</string>
+    <string name="ft8u_error_text_range">O texto deve ter 1–143 bytes UTF-8</string>
+    <string name="ft8u_waiting_slot">Aguardando slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Transmitindo %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Personalizada</string>
+    <string name="customFreqMhzHint">Frequência em MHz (ex.: 14.090)</string>
+    <string name="customFreqInvalidMhz">Introduza MHz com 3 casas decimais (ex.: 14.090)</string>
+</resources>

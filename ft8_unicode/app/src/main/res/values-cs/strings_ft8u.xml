@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Čekání na rámce FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Zadejte text (UTF-8)</string>
+    <string name="ft8u_send">Vysílat</string>
+    <string name="ft8u_stop">Zastavit</string>
+    <string name="ft8u_enter_text">Nejprve zadejte text</string>
+    <string name="ft8u_preparing">Příprava vysílání…</string>
+    <string name="ft8u_bytes">Bajty</string>
+    <string name="ft8u_frames">Rámce</string>
+    <string name="ft8u_time_s">Čas</string>
+    <string name="ft8u_history_actions">Akce historie</string>
+    <string name="ft8u_copy">Kopírovat</string>
+    <string name="ft8u_copy_all">Kopírovat vše</string>
+    <string name="ft8u_clear_history">Vymazat historii</string>
+    <string name="ft8u_close">Zavřít</string>
+    <string name="ft8u_status_transmitting">Vysílání</string>
+    <string name="ft8u_status_transmit_complete">Vysílání dokončeno</string>
+    <string name="ft8u_status_transmit_abort">Vysílání přerušeno</string>
+    <string name="ft8u_status_receiving">Příjem</string>
+    <string name="ft8u_status_received_complete">Příjem dokončen</string>
+    <string name="ft8u_status_received_error">Chyba příjmu</string>
+    <string name="ft8u_status_received_incomplete">Příjem neúplný</string>
+    <string name="ft8u_error_mode_unavailable">Dostupné pouze v režimu FT8</string>
+    <string name="ft8u_error_text_range">Text musí mít 1–143 bajtů UTF-8</string>
+    <string name="ft8u_waiting_slot">Čekání na slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Vysílání %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Vlastní</string>
+    <string name="customFreqMhzHint">Frekvence v MHz (např. 14.090)</string>
+    <string name="customFreqInvalidMhz">Zadejte MHz se 3 desetinnými místy (např. 14.090)</string>
+</resources>

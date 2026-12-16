@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">FT8 Unicode çerçeveleri bekleniyor…</string>
+    <string name="ft8u_input_hint">Metin girin (UTF-8)</string>
+    <string name="ft8u_send">Gönder</string>
+    <string name="ft8u_stop">Durdur</string>
+    <string name="ft8u_enter_text">Önce metin girin</string>
+    <string name="ft8u_preparing">Gönderim hazırlanıyor…</string>
+    <string name="ft8u_bytes">Bayt</string>
+    <string name="ft8u_frames">Çerçeve</string>
+    <string name="ft8u_time_s">Süre</string>
+    <string name="ft8u_history_actions">Geçmiş işlemleri</string>
+    <string name="ft8u_copy">Kopyala</string>
+    <string name="ft8u_copy_all">Tümünü kopyala</string>
+    <string name="ft8u_clear_history">Geçmişi temizle</string>
+    <string name="ft8u_close">Kapat</string>
+    <string name="ft8u_status_transmitting">Gönderiliyor</string>
+    <string name="ft8u_status_transmit_complete">Gönderim tamamlandı</string>
+    <string name="ft8u_status_transmit_abort">Gönderim durduruldu</string>
+    <string name="ft8u_status_receiving">Alınıyor</string>
+    <string name="ft8u_status_received_complete">Alım tamamlandı</string>
+    <string name="ft8u_status_received_error">Alım hatası</string>
+    <string name="ft8u_status_received_incomplete">Alım eksik</string>
+    <string name="ft8u_error_mode_unavailable">Yalnızca FT8 modunda kullanılabilir</string>
+    <string name="ft8u_error_text_range">Metin 1–143 bayt UTF-8 olmalıdır</string>
+    <string name="ft8u_waiting_slot">%1$s dilimi bekleniyor (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Gönderiliyor %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Özel</string>
+    <string name="customFreqMhzHint">Frekans (MHz, örn. 14.090)</string>
+    <string name="customFreqInvalidMhz">MHz değerini 3 ondalıkla girin (örn. 14.090)</string>
+</resources>

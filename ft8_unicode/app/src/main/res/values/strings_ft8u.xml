@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Waiting for FT8 Unicode frames\u2026</string>
+    <string name="ft8u_input_hint">Enter text (UTF-8)</string>
+    <string name="ft8u_send">Transmit</string>
+    <string name="ft8u_stop">Stop</string>
+    <string name="ft8u_enter_text">Enter text first</string>
+    <string name="ft8u_preparing">Preparing to transmit\u2026</string>
+    <string name="ft8u_bytes">Bytes</string>
+    <string name="ft8u_frames">Frames</string>
+    <string name="ft8u_time_s">Time</string>
+    <string name="ft8u_history_actions">History actions</string>
+    <string name="ft8u_copy">Copy</string>
+    <string name="ft8u_copy_all">Copy all</string>
+    <string name="ft8u_clear_history">Clear history</string>
+    <string name="ft8u_close">Close</string>
+    <string name="ft8u_status_transmitting">Transmitting</string>
+    <string name="ft8u_status_transmit_complete">Transmit complete</string>
+    <string name="ft8u_status_transmit_abort">Transmit aborted</string>
+    <string name="ft8u_status_receiving">Receiving</string>
+    <string name="ft8u_status_received_complete">Received complete</string>
+    <string name="ft8u_status_received_error">Receive error</string>
+    <string name="ft8u_status_received_incomplete">Received incomplete</string>
+    <string name="ft8u_error_mode_unavailable">Available only in FT8 mode</string>
+    <string name="ft8u_error_text_range">Text must be 1\u2013143 UTF-8 bytes</string>
+    <string name="ft8u_waiting_slot">Waiting for slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Transmitting %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Custom</string>
+    <string name="customFreqMhzHint">Dial frequency in MHz (e.g. 14.090)</string>
+    <string name="customFreqInvalidMhz">Enter MHz with 3 decimals (e.g. 14.090)</string>
+</resources>

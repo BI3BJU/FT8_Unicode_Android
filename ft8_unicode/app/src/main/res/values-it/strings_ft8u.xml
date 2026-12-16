@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">In attesa di trame FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Inserisci testo (UTF-8)</string>
+    <string name="ft8u_send">Trasmetti</string>
+    <string name="ft8u_stop">Ferma</string>
+    <string name="ft8u_enter_text">Inserisci prima il testo</string>
+    <string name="ft8u_preparing">Preparazione alla trasmissione…</string>
+    <string name="ft8u_bytes">Byte</string>
+    <string name="ft8u_frames">Trame</string>
+    <string name="ft8u_time_s">Tempo</string>
+    <string name="ft8u_history_actions">Azioni cronologia</string>
+    <string name="ft8u_copy">Copia</string>
+    <string name="ft8u_copy_all">Copia tutto</string>
+    <string name="ft8u_clear_history">Cancella cronologia</string>
+    <string name="ft8u_close">Chiudi</string>
+    <string name="ft8u_status_transmitting">Trasmissione in corso</string>
+    <string name="ft8u_status_transmit_complete">Trasmissione completata</string>
+    <string name="ft8u_status_transmit_abort">Trasmissione interrotta</string>
+    <string name="ft8u_status_receiving">Ricezione in corso</string>
+    <string name="ft8u_status_received_complete">Ricezione completa</string>
+    <string name="ft8u_status_received_error">Errore di ricezione</string>
+    <string name="ft8u_status_received_incomplete">Ricezione incompleta</string>
+    <string name="ft8u_error_mode_unavailable">Disponibile solo in modalità FT8</string>
+    <string name="ft8u_error_text_range">Il testo deve essere di 1–143 byte UTF-8</string>
+    <string name="ft8u_waiting_slot">In attesa dello slot %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Trasmissione %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Personalizzata</string>
+    <string name="customFreqMhzHint">Frequenza in MHz (es. 14.090)</string>
+    <string name="customFreqInvalidMhz">Inserisci MHz con 3 decimali (es. 14.090)</string>
+</resources>

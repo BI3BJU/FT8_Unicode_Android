@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">Esperando tramas FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Introduce texto (UTF-8)</string>
+    <string name="ft8u_send">Transmitir</string>
+    <string name="ft8u_stop">Detener</string>
+    <string name="ft8u_enter_text">Introduce texto primero</string>
+    <string name="ft8u_preparing">Preparando la transmisión…</string>
+    <string name="ft8u_bytes">Bytes</string>
+    <string name="ft8u_frames">Tramas</string>
+    <string name="ft8u_time_s">Tiempo</string>
+    <string name="ft8u_history_actions">Acciones del historial</string>
+    <string name="ft8u_copy">Copiar</string>
+    <string name="ft8u_copy_all">Copiar todo</string>
+    <string name="ft8u_clear_history">Borrar historial</string>
+    <string name="ft8u_close">Cerrar</string>
+    <string name="ft8u_status_transmitting">Transmitiendo</string>
+    <string name="ft8u_status_transmit_complete">Transmisión completada</string>
+    <string name="ft8u_status_transmit_abort">Transmisión abortada</string>
+    <string name="ft8u_status_receiving">Recibiendo</string>
+    <string name="ft8u_status_received_complete">Recepción completa</string>
+    <string name="ft8u_status_received_error">Error de recepción</string>
+    <string name="ft8u_status_received_incomplete">Recepción incompleta</string>
+    <string name="ft8u_error_mode_unavailable">Disponible solo en modo FT8</string>
+    <string name="ft8u_error_text_range">El texto debe tener 1–143 bytes UTF-8</string>
+    <string name="ft8u_waiting_slot">Esperando ranura %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Transmitiendo %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Personalizada</string>
+    <string name="customFreqMhzHint">Frecuencia en MHz (p. ej. 14.090)</string>
+    <string name="customFreqInvalidMhz">Introduzca MHz con 3 decimales (p. ej. 14.090)</string>
+</resources>

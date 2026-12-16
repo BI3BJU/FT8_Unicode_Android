@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">En attente de trames FT8 Unicode…</string>
+    <string name="ft8u_input_hint">Saisir le texte (UTF-8)</string>
+    <string name="ft8u_send">Émettre</string>
+    <string name="ft8u_stop">Arrêter</string>
+    <string name="ft8u_enter_text">Saisissez d’abord le texte</string>
+    <string name="ft8u_preparing">Préparation de l’émission…</string>
+    <string name="ft8u_bytes">Octets</string>
+    <string name="ft8u_frames">Trames</string>
+    <string name="ft8u_time_s">Temps</string>
+    <string name="ft8u_history_actions">Actions de l’historique</string>
+    <string name="ft8u_copy">Copier</string>
+    <string name="ft8u_copy_all">Tout copier</string>
+    <string name="ft8u_clear_history">Effacer l’historique</string>
+    <string name="ft8u_close">Fermer</string>
+    <string name="ft8u_status_transmitting">Émission en cours</string>
+    <string name="ft8u_status_transmit_complete">Émission terminée</string>
+    <string name="ft8u_status_transmit_abort">Émission interrompue</string>
+    <string name="ft8u_status_receiving">Réception en cours</string>
+    <string name="ft8u_status_received_complete">Réception complète</string>
+    <string name="ft8u_status_received_error">Erreur de réception</string>
+    <string name="ft8u_status_received_incomplete">Réception incomplète</string>
+    <string name="ft8u_error_mode_unavailable">Disponible uniquement en mode FT8</string>
+    <string name="ft8u_error_text_range">Le texte doit faire 1–143 octets UTF-8</string>
+    <string name="ft8u_waiting_slot">Attente du créneau %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">Émission %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">Personnalisée</string>
+    <string name="customFreqMhzHint">Fréquence en MHz (ex. 14.090)</string>
+    <string name="customFreqInvalidMhz">Saisissez des MHz avec 3 décimales (ex. 14.090)</string>
+</resources>

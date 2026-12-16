@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft8u_title">FT8 Unicode</string>
+    <string name="ft8u_waiting">بانتظار إطارات FT8 Unicode…</string>
+    <string name="ft8u_input_hint">أدخل النص (UTF-8)</string>
+    <string name="ft8u_send">إرسال</string>
+    <string name="ft8u_stop">إيقاف</string>
+    <string name="ft8u_enter_text">أدخل النص أولاً</string>
+    <string name="ft8u_preparing">جارٍ التحضير للإرسال…</string>
+    <string name="ft8u_bytes">بايت</string>
+    <string name="ft8u_frames">إطارات</string>
+    <string name="ft8u_time_s">الوقت</string>
+    <string name="ft8u_history_actions">إجراءات السجل</string>
+    <string name="ft8u_copy">نسخ</string>
+    <string name="ft8u_copy_all">نسخ الكل</string>
+    <string name="ft8u_clear_history">مسح السجل</string>
+    <string name="ft8u_close">إغلاق</string>
+    <string name="ft8u_status_transmitting">جارٍ الإرسال</string>
+    <string name="ft8u_status_transmit_complete">اكتمل الإرسال</string>
+    <string name="ft8u_status_transmit_abort">أُوقف الإرسال</string>
+    <string name="ft8u_status_receiving">جارٍ الاستقبال</string>
+    <string name="ft8u_status_received_complete">اكتمل الاستقبال</string>
+    <string name="ft8u_status_received_error">خطأ في الاستقبال</string>
+    <string name="ft8u_status_received_incomplete">استقبال غير مكتمل</string>
+    <string name="ft8u_error_mode_unavailable">متاح في وضع FT8 فقط</string>
+    <string name="ft8u_error_text_range">يجب أن يكون النص 1–143 بايت UTF-8</string>
+    <string name="ft8u_waiting_slot">بانتظار الفتحة %1$s (%2$d/%3$d)</string>
+    <string name="ft8u_transmitting_progress">جارٍ الإرسال %1$d/%2$d</string>
+    <string name="ft8u_badge_i3">i3=6</string>
+    <string name="custom_band_row">مخصص</string>
+    <string name="customFreqMhzHint">تردد الاتصال بالميغاهرتز (مثال 14.090)</string>
+    <string name="customFreqInvalidMhz">أدخل التردد بالميغاهرتز بثلاثة أرقام عشرية (مثال 14.090)</string>
+</resources>
