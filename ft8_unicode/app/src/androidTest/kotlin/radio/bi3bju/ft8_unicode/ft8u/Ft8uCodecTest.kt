@@ -74,8 +74,10 @@ class Ft8uCodecTest {
     }
 
     @Test
-    fun rejectsNonBmp() {
-        assertEquals(-3, pack("\uD83D\uDE00").first)
+    fun acceptsFourByteCharacters() {
+        val (n, _, f2) = pack("\uD83D\uDE00")
+        assertEquals(1, n)
+        assertEquals(0, f2[0].toInt())
     }
 
     @Test
@@ -108,8 +110,9 @@ class Ft8uCodecTest {
         assertEquals(1, state)
         val drained = Ft8uNative.drain()
         assertNotNull(drained)
-        assertEquals(1, drained!!.size)
-        val parts = drained[0].split('\u0001')
+        val records = String(drained!!, Charsets.UTF_8).split('\u0002').filter { it.isNotEmpty() }
+        assertEquals(1, records.size)
+        val parts = records[0].split('\u0001')
         assertEquals(6, parts.size)
         assertEquals("A", parts[5])
     }

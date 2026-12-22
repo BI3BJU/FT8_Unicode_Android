@@ -3,15 +3,15 @@
 
 # FT8 Unicode
 
-[![Version](https://img.shields.io/badge/VERSION-1.1.0.261216-blue?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android)
+[![Version](https://img.shields.io/badge/VERSION-1.1.0.261222-blue?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android)
 [![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android)
 [![License](https://img.shields.io/badge/LICENSE-MIT-yellow?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android/blob/main/LICENSE)
-[![Release](https://img.shields.io/badge/RELEASE-1.1.0.261216-blue?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android/releases)
+[![Release](https://img.shields.io/badge/RELEASE-1.1.0.261222-blue?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android/releases)
 [![Download](https://img.shields.io/badge/DOWNLOAD-APK-success?style=for-the-badge)](https://github.com/BI3BJU/FT8_Unicode_Android/releases)
 
 **FT8 on Android — standard FT8 plus Unicode long-text messaging.**
 
-FT8 Unicode is an Android derivative of FT8AF. It keeps all of FT8AF's standard FT8 operation, radio control, logging, map and waterfall features, and adds the **FT8 Unicode extension (i3=6)**: UTF-8 text is split into frames and sent over consecutive FT8 slots. A single message is limited to **143 bytes** (BMP characters only, about 47 CJK characters) and **16 frames** (about 4 minutes). Standard FT8 clients treat i3=6 as an unknown message type and ignore it, so normal operation is unaffected.
+FT8 Unicode is an Android derivative of FT8AF. It keeps all of FT8AF's standard FT8 operation, radio control, logging, map and waterfall features, and adds the **FT8 Unicode extension (i3=6)**: UTF-8 text is split into frames and sent over consecutive FT8 slots. A single message is limited to **143 bytes** (full UTF-8, including 4-byte characters such as emoji; about 47 CJK characters) and **16 frames** (about 4 minutes). Standard FT8 clients treat i3=6 as an unknown message type and ignore it, so normal operation is unaffected.
 
 The Android app is based on [FT8AF](https://github.com/patrickrb/FT8AF) and uses the same over-the-air FT8 Unicode protocol as the JTDX-based Windows version, so Unicode messages can be exchanged directly in both directions.
 
@@ -35,7 +35,7 @@ The FT8 Unicode extension uses the standard FT8 physical layer and channel codin
 ### Encoding
 
 1. Strip leading and trailing spaces; an empty message is rejected (`EMPTY_TEXT`).
-2. UTF-8 encode, strictly BMP (1–3-byte characters; 4-byte characters, the surrogate range and U+0000 are rejected).
+2. UTF-8 encode (1–4-byte characters; the surrogate range and U+0000 are rejected).
 3. `L ≤ 143` bytes; frame count `N = max(1, ceil((L + 1) / 9)) ≤ 16`.
 4. Pad on the right with `0x00` to `9N − 1` bytes.
 5. `CRC8 = CRC-8/ATM` (polynomial `0x07`, initial value `0x00`, no reflection, xorout `0x00`) over all `9N − 1` bytes.
@@ -51,7 +51,7 @@ The FT8 Unicode extension uses the standard FT8 physical layer and channel codin
 | 8 | 71 | 2 min |
 | 16 | 143 | 4 min |
 
-A BMP CJK character is about 3 bytes; ASCII is 1 byte per character.
+A CJK character is about 3 bytes, an emoji or other supplementary-plane character 4 bytes; ASCII is 1 byte per character.
 
 ### Test vectors
 
@@ -84,7 +84,6 @@ CRC check value: `CRC8("123456789") = 0xF4`.
 - No retransmission or acknowledgement; a lost intermediate frame causes misalignment, which the CRC can flag as incomplete.
 - Maximum message length is 143 bytes; longer text must be split by the application.
 - Text must not contain U+0000 (it conflicts with the `0x00` padding byte).
-- 4-byte UTF-8 (emoji, etc.) is not supported.
 - FT8 clients without this extension treat i3=6 as an unknown type and continue to work normally.
 
 ## Features
@@ -101,7 +100,7 @@ CRC check value: `CRC8("123456789") = 0xF4`.
 
 **Transmit**
 
-- Type text in the Unicode input field (up to 143 BMP bytes) and tap Transmit;
+- Type text in the Unicode input field (up to 143 UTF-8 bytes) and tap Transmit;
 - waits for the next 15-second slot and transmits consecutive frames, up to 16;
 - the UI shows `Bytes sent/total`, `Frames sent/total`, `Time sent/total`;
 - normal completion clears the input field and resets all three counters to zero;
@@ -176,7 +175,7 @@ FT8 Unicode for Android and FT8 Unicode for Windows use the same over-the-air pr
 - standard FT8 messages are fully compatible and unaffected by the extension;
 - `i3=6` Unicode extension frames (72-bit data + 2-bit f2 + i3) work in both directions;
 - no gateway or text conversion is needed: both programs transmit and receive the same FT8 waveform at the same audio offset;
-- verified with Android `1.1.0.261216` and Windows `2.2.159.261216` (JTDX-based);
+- verified with Android `1.1.0.261222` and Windows `2.2.159.261222` (JTDX-based);
 - Unicode text requires both ends to run a build that supports i3=6.
 
 ## Install
@@ -228,7 +227,7 @@ gradlew.bat assembleRelease ^
 
 Current version:
 
-- **Version:** `1.1.0.261216` (versionCode 5)
+- **Version:** `1.1.0.261222` (versionCode 5)
 - **Application ID:** `radio.bi3bju.ft8_unicode`
 - **Display name:** FT8 Unicode
 - **Minimum Android:** 6.0 (API 23)

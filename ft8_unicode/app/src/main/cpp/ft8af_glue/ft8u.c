@@ -50,7 +50,16 @@ int ft8u_validate_utf8(const uint8_t *s, int n)
 
             i += 3; continue;
         }
-        /* 4-byte sequences (emoji etc.) are outside BMP. */
+        if (b >= 0xF0 && b <= 0xF4) {
+            if (i + 3 >= n) return FT8U_ERR_NON_BMP;
+            uint8_t b1 = s[i + 1], b2 = s[i + 2], b3 = s[i + 3];
+            if ((b1 & 0xC0) != 0x80 || (b2 & 0xC0) != 0x80 || (b3 & 0xC0) != 0x80) {
+                return FT8U_ERR_NON_BMP;
+            }
+            if (b == 0xF0 && b1 < 0x90) return FT8U_ERR_NON_BMP; /* overlong */
+            if (b == 0xF4 && b1 > 0x8F) return FT8U_ERR_NON_BMP; /* > U+10FFFF */
+            i += 4; continue;
+        }
         return FT8U_ERR_NON_BMP;
     }
     return FT8U_OK;
